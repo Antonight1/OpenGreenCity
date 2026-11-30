@@ -107,4 +107,14 @@ OpenGreenCity è un progetto indipendente, senza scopo di lucro, **ideato e svil
 
 ## 📄 Licenza
 
-Rilasciato con **licenza MIT** — vedi [LICENSE](LICENSE). Puoi usarlo, modificarlo e ridistribuirlo, anche commercialmente, mantenendo l'attribuzione.
+Rilasciato con **GNU Affero General Public License v3.0** — vedi [LICENSE](LICENSE).
+Copyright (C) 2026 Antonio Bollito.
+
+In pratica:
+
+- ✅ Puoi usarlo, modificarlo, distribuirlo e anche offrirlo come servizio (anche a pagamento)
+- ✅ Puoi adattarlo alla tua città senza chiedere permesso
+- ⚠️ Se lo modifichi e lo metti online come servizio, **devi pubblicare il codice modificato** (art. 13 AGPL): le migliorie tornano alla comunità
+- ⚠️ Non puoi chiuderlo e rivenderlo come prodotto proprietario
+
+È una licenza pensata per le infrastrutture civiche: resta di tutti, anche quando qualcuno ci costruisce sopra. Il nome e il logo del progetto **non** sono coperti dalla licenza: un fork può usare il codice, ma non presentarsi come l'OpenGreenCity ufficiale.

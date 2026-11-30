@@ -68,6 +68,10 @@ curl -I https://tuodominio.it
 
 Netlify ha un piano gratuito sufficiente per un progetto di quartiere. Il database gratuito ha limiti di spazio/ore: controlla i limiti correnti prima di lanciare una campagna grossa.
 
+## Nota sulla licenza
+
+Il progetto è distribuito con **AGPL-3.0**. Se modifichi il codice e lo metti online come servizio, devi rendere pubblico il codice modificato. Se lo usi "così com'è", ti basta mantenere le note di copyright e la licenza.
+
 ## Alternativa senza Netlify
 
 Le funzioni in `netlify/functions` sono handler `Request → Response` standard (Web API). Puoi portarle su Cloudflare Workers, Vercel, Deno Deploy o un piccolo server Node, cambiando solo il layer di connessione al database (`db/index.ts`).

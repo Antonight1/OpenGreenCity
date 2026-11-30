@@ -1,7 +1,7 @@
 {
   "name": "opengreencity",
   "description": "Template aperto per una piattaforma civica di sostenibilità urbana",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "private": true,
   "type": "module",
   "scripts": {

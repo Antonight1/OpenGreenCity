@@ -43,4 +43,4 @@ Non serve essere sviluppatori esperti: anche correggere un testo o una traduzion
 
 ## Licenza dei contributi
 
-Contribuendo accetti che il tuo lavoro venga distribuito con la licenza MIT del progetto (vedi [LICENSE](LICENSE)).
+Contribuendo accetti che il tuo lavoro venga distribuito con la licenza **AGPL-3.0** del progetto (vedi [LICENSE](LICENSE)).
