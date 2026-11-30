@@ -67,6 +67,17 @@
   .dot-pending{ background:#d8cdb2; }
   .btn-outline{ display:block; text-align:center; width:100%; padding:11px; border-radius:8px; border:1px solid var(--line-dark); font-size:13.5px; font-weight:600; text-decoration:none; color:var(--basalt); }
   .btn-outline:hover{ border-color:var(--basalt); }
+
+  @media (max-width: 860px){
+    .wrap{ padding:0 20px; }
+    nav .wrap{ gap:12px; }
+    .layout{ grid-template-columns:1fr; gap:32px; }
+    h1.title{ font-size:28px; }
+  }
+  @media (max-width: 600px){
+    .back{ display:none; }
+    .thread-body .who span{ display:block; margin:2px 0 0; }
+  }
 </style>
 </head>
 <body>

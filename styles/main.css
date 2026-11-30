@@ -127,6 +127,22 @@ nav.site-nav .inner {
 /* --- Language visibility (JS sets inline display) --- */
 .lang-en { display: none; }
 
+/* --- Hero --- */
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: center;
+}
+.hero-strip {
+    display: flex; gap: 2px; height: 88px; margin-top: 56px;
+}
+.hero-strip span { flex: 1; border-radius: 3px; }
+@media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .hero-strip { height: 56px; margin-top: 36px; }
+}
+
 /* --- Buttons --- */
 .btn {
     display: inline-flex; align-items: center; gap: 8px;
@@ -198,15 +214,16 @@ nav.site-nav .inner {
 .issue-body { flex: 1; min-width: 0; }
 .issue-title { font-weight: 600; font-size: 15px; margin-bottom: 4px; color: var(--basalt); }
 .issue-meta {
-    font-size: 12px; color: #8a8578; display: flex; gap: 12px;
-    flex-wrap: wrap; font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px; color: #8a8578; display: flex; gap: 10px;
+    flex-wrap: wrap; align-items: center; font-family: 'IBM Plex Mono', monospace;
 }
-.issue-meta .num { color: var(--brick); }
+.issue-meta .num { color: var(--brick); white-space: nowrap; }
 .issue-right {
     display: flex; align-items: center; gap: 16px;
     font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8a8578;
     flex-shrink: 0;
 }
+.contrib { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .avatars { display: flex; }
 .avatar {
     width: 24px; height: 24px; border-radius: 50%;
@@ -238,7 +255,9 @@ nav.site-nav .inner {
     text-transform: uppercase; letter-spacing: 0.06em;
     color: var(--tufo-dim); margin-bottom: 14px;
     display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: 4px 12px;
 }
+.canopy-card .label .mono { white-space: nowrap; }
 .canopy-track {
     position: relative; height: 14px; background: rgba(255,255,255,0.06);
     border-radius: 8px; overflow: hidden; margin-bottom: 12px;
@@ -356,12 +375,15 @@ nav.site-nav .inner {
 .fund-sources { display: flex; flex-direction: column; gap: 8px; }
 .fund-row {
     display: flex; justify-content: space-between; align-items: center;
+    gap: 8px 14px; flex-wrap: wrap;
     background: rgba(255,255,255,0.55); border-radius: 8px; padding: 13px 16px;
     font-size: 13.5px;
 }
+.fund-row > span:first-child { min-width: 0; }
 .fund-tag {
     font-family: 'IBM Plex Mono', monospace; font-size: 10.5px;
     padding: 3px 8px; border-radius: 4px; background: var(--basalt); color: var(--paper);
+    white-space: nowrap;
 }
 
 /* --- Forms --- */
@@ -472,8 +494,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 /* --- Section spacing --- */
-section { padding: 80px 0; }
+section { padding: 88px 0; }
 .section-block { border-top: 1px solid var(--line-dark); }
+.section-head {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    gap: 20px; flex-wrap: wrap; margin-bottom: 40px;
+}
+.section-head h2, .inspiration-head h2, .fund-section h2 {
+    font-size: 30px; line-height: 1.15; margin-bottom: 8px;
+}
+.section-head p { color: #5c5a52; font-size: 14.5px; max-width: 60ch; }
 .section-kicker {
     color: var(--leaf);
     font-size: 11px;
@@ -486,22 +516,32 @@ section { padding: 80px 0; }
 .section-process { background: var(--paper-bright); border-bottom: 1px solid var(--line-dark); }
 .section-funding { background: #fff; }
 
+/* --- Page layouts --- */
+.comparison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.project-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 44px; align-items: start; }
+
 /* --- Responsive --- */
 @media (max-width: 860px) {
     .wrap, .wrap-md, .wrap-sm { padding: 0 20px; }
-    nav.site-nav .inner { padding: 0 20px; }
+    nav.site-nav .inner { padding: 0 20px; gap: 12px; }
     .nav-links { display: none; }
+    .nav-cta { display: none; }
     .mobile-menu-btn { display: block; }
     .hero-grid { grid-template-columns: 1fr; }
     h1.headline { font-size: 36px !important; }
     .process { grid-template-columns: 1fr; }
     .inspiration-grid { grid-template-columns: 1fr; }
-    .fund-section { grid-template-columns: 1fr; padding: 32px; }
+    .fund-section { grid-template-columns: 1fr; padding: 32px; gap: 28px; }
     .row2 { grid-template-columns: 1fr; }
+    .comparison-grid, .team-grid, .project-layout { grid-template-columns: 1fr; }
+    .project-layout { gap: 32px; }
     .type-toggle { flex-direction: column; }
-    section { padding: 56px 0; }
+    section { padding: 64px 0; }
+    .section-head { margin-bottom: 32px; }
+    .section-head h2, .inspiration-head h2, .fund-section h2 { font-size: 26px; }
     footer.site-footer .inner { flex-direction: column; align-items: flex-start; gap: 20px; }
-    .zonemap-grid { grid-template-columns: repeat(5, 1fr); }
+    .zonemap-grid { grid-template-columns: repeat(5, 1fr); grid-template-rows: none; grid-auto-rows: 40px; }
 }
 
 @media (max-width: 600px) {
