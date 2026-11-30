@@ -1,7 +1,7 @@
-// ===== MakeNapoliGreen — Main JavaScript =====
+// ===== OpenGreenCity — Main JavaScript =====
 
 // ===== LANGUAGE TOGGLE =====
-const LANG_KEY = 'mng_lang';
+const LANG_KEY = 'ogc_lang';
 
 function applyLanguage(lang) {
     document.querySelectorAll('.lang-it').forEach(el => {
@@ -30,7 +30,7 @@ function getCurrentLang() {
 
 function toggleLanguage() {
     applyLanguage(getCurrentLang() === 'it' ? 'en' : 'it');
-    document.dispatchEvent(new CustomEvent('mng-lang-change'));
+    document.dispatchEvent(new CustomEvent('ogc-lang-change'));
 }
 
 // ===== DOM READY =====

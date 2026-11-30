@@ -1,7 +1,12 @@
 {
-  "name": "makenapoligreen",
+  "name": "opengreencity",
+  "description": "Template aperto per una piattaforma civica di sostenibilità urbana",
+  "license": "MIT",
   "private": true,
   "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  },
   "dependencies": {
     "@netlify/database": "^1.1.0",
     "drizzle-orm": "^1.0.0-beta.22"

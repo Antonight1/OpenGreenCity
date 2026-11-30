@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Registro Progetti — MakeNapoliGreen</title>
-  <meta name="description" content="Registro pubblico di tutti i progetti e le segnalazioni di sostenibilità urbana su MakeNapoliGreen." />
+  <title>Registro Progetti — OpenGreenCity</title>
+  <meta name="description" content="Registro pubblico di tutti i progetti e le segnalazioni di sostenibilità urbana su OpenGreenCity." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
 
 <nav class="site-nav" aria-label="Navigazione principale">
   <div class="inner">
-    <a href="index.html" class="brand"><span class="dot"></span>MakeNapoliGreen</a>
+    <a href="index.html" class="brand"><span class="dot"></span>OpenGreenCity</a>
     <div class="nav-links">
       <a href="index.html#mappa"><span class="lang-it">Mappa</span><span class="lang-en">Map</span></a>
       <a href="projects.html" style="color:var(--paper);"><span class="lang-it">Progetti</span><span class="lang-en">Projects</span></a>
@@ -123,28 +123,28 @@
 
 <footer class="site-footer">
   <div class="inner">
-    <div class="brand"><span class="dot"></span>MakeNapoliGreen</div>
+    <div class="brand"><span class="dot"></span>OpenGreenCity</div>
     <nav>
       <a href="projects.html"><span class="lang-it">Progetti</span><span class="lang-en">Projects</span></a>
       <a href="start.html"><span class="lang-it">Proponi</span><span class="lang-en">Propose</span></a>
       <a href="about.html"><span class="lang-it">Chi Siamo</span><span class="lang-en">About</span></a>
     </nav>
-    <span>© 2026 MakeNapoliGreen</span>
+    <span>© 2026 OpenGreenCity</span>
   </div>
 </footer>
 
 <button id="back-to-top" aria-label="Torna in cima">↑</button>
 
-<script src="projects.js"></script>
-<script src="cookie-banner.js"></script>
-<script src="exit-survey.js"></script>
-<script src="script.js"></script>
+<script src="data/projects.js"></script>
+<script src="scripts/cookie-banner.js"></script>
+<script src="scripts/exit-survey.js"></script>
+<script src="scripts/main.js"></script>
 <script>
   // Initial render on page load
   document.addEventListener('DOMContentLoaded', function () {
     filterProjects();
     // Re-render on language change
-    document.addEventListener('mng-lang-change', filterProjects);
+    document.addEventListener('ogc-lang-change', filterProjects);
   });
 </script>
 </body>

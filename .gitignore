@@ -1,2 +1,16 @@
-# Local Netlify folder
+# Dipendenze
+node_modules/
+
+# Variabili d'ambiente e segreti (MAI committare)
+.env
+.env.*
+*.pem
+*.key
+
+# Netlify locale
 .netlify
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

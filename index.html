@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MakeNapoliGreen — Dove non c'è un albero, apri un'istanza.</title>
+  <title>OpenGreenCity — Dove non c'è un albero, apri un'istanza.</title>
   <meta name="description" content="Piattaforma civica per la sostenibilità urbana a Napoli e in Campania. Segnala, proponi, realizza." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
 
@@ -16,7 +16,7 @@
 <nav class="site-nav" aria-label="Navigazione principale">
   <div class="inner">
     <a href="index.html" class="brand">
-      <span class="dot" aria-hidden="true"></span>MakeNapoliGreen
+      <span class="dot" aria-hidden="true"></span>OpenGreenCity
     </a>
     <div class="nav-links">
       <a href="#mappa"><span class="lang-it">Mappa</span><span class="lang-en">Map</span></a>
@@ -59,8 +59,8 @@
           <span class="lang-en">Naples doesn't wait<br>for shade, it <em style="font-style:normal;color:var(--leaf-bright)">designs</em> it.</span>
         </h1>
         <p style="font-size:17px;color:var(--tufo-dim);max-width:46ch;margin-bottom:30px;line-height:1.65;">
-          <span class="lang-it">Dove non c'è un albero, apri un'istanza. Dove c'è un'idea, apri un progetto. MakeNapoliGreen mette segnalazioni, proposte e cantieri sullo stesso registro pubblico — tracciabile come un repository, aperto come una piazza.</span>
-          <span class="lang-en">Where there's no tree, open an issue. Where there's an idea, open a project. MakeNapoliGreen puts reports, proposals and works on the same public register — traceable as a repository, open as a square.</span>
+          <span class="lang-it">Dove non c'è un albero, apri un'istanza. Dove c'è un'idea, apri un progetto. OpenGreenCity mette segnalazioni, proposte e cantieri sullo stesso registro pubblico — tracciabile come un repository, aperto come una piazza.</span>
+          <span class="lang-en">Where there's no tree, open an issue. Where there's an idea, open a project. OpenGreenCity puts reports, proposals and works on the same public register — traceable as a repository, open as a square.</span>
         </p>
         <div style="display:flex;gap:14px;margin-bottom:52px;flex-wrap:wrap;">
           <a href="start.html" class="btn btn-primary">
@@ -357,8 +357,8 @@
           <span class="lang-en">One project, multiple sources</span>
         </h2>
         <p>
-          <span class="lang-it">MakeNapoliGreen non dipende da un solo canale di finanziamento. Ogni progetto raccoglie risorse da più fonti, con la rendicontazione sempre visibile.</span>
-          <span class="lang-en">MakeNapoliGreen doesn't rely on a single funding channel. Each project collects resources from multiple sources, with reporting always visible.</span>
+          <span class="lang-it">OpenGreenCity non dipende da un solo canale di finanziamento. Ogni progetto raccoglie risorse da più fonti, con la rendicontazione sempre visibile.</span>
+          <span class="lang-en">OpenGreenCity doesn't rely on a single funding channel. Each project collects resources from multiple sources, with reporting always visible.</span>
         </p>
       </div>
       <div class="fund-sources">
@@ -387,7 +387,7 @@
 <!-- ===== FOOTER ===== -->
 <footer class="site-footer">
   <div class="inner">
-    <div class="brand"><span class="dot" aria-hidden="true"></span>MakeNapoliGreen</div>
+    <div class="brand"><span class="dot" aria-hidden="true"></span>OpenGreenCity</div>
     <nav>
       <a href="projects.html"><span class="lang-it">Progetti</span><span class="lang-en">Projects</span></a>
       <a href="start.html"><span class="lang-it">Proponi</span><span class="lang-en">Propose</span></a>
@@ -402,10 +402,10 @@
 
 <button id="back-to-top" aria-label="Torna in cima">↑</button>
 
-<script src="projects.js"></script>
-<script src="cookie-banner.js"></script>
-<script src="exit-survey.js"></script>
-<script src="script.js"></script>
+<script src="data/projects.js"></script>
+<script src="scripts/cookie-banner.js"></script>
+<script src="scripts/exit-survey.js"></script>
+<script src="scripts/main.js"></script>
 <script>
   // Zone grid
   const pattern = [
@@ -437,7 +437,7 @@
   (function () {
     const container = document.getElementById('home-issues');
     if (!container || typeof projects === 'undefined') return;
-    const lang = (function(){ try { return localStorage.getItem('mng_lang') || 'it'; } catch(e){ return 'it'; } })();
+    const lang = (function(){ try { return localStorage.getItem('ogc_lang') || 'it'; } catch(e){ return 'it'; } })();
     const dotMap = { 'Attivo': 'dot-attivo', 'Idea': 'dot-idea', 'Completato': 'dot-completato' };
     const labelIT = { 'Attivo': 'Attivo', 'Idea': 'Idea', 'Completato': 'Completato' };
     const labelEN = { 'Attivo': 'Active', 'Idea': 'Idea', 'Completato': 'Completed' };

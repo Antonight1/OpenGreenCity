@@ -1,4 +1,4 @@
-// MakeNapoliGreen — Project Data
+// OpenGreenCity — Project Data
 const projects = [
   {
     id: 'aiuola-bagnoli',

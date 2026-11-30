@@ -1,6 +1,6 @@
 (function () {
     'use strict';
-    const KEY = 'mng_cookie_consent';
+    const KEY = 'ogc_cookie_consent';
     if (localStorage.getItem(KEY)) return;
 
     function show() {

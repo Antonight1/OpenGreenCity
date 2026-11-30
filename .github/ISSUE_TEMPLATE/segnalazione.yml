@@ -1,0 +1,51 @@
+name: 🐛 Segnalazione o problema
+description: Un luogo ha un problema, oppure il sito non funziona
+title: "[Segnalazione] "
+labels: ["segnalazione"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Cosa vuoi segnalare?
+      options:
+        - Un problema urbano (degrado, mancanza di verde, rifiuti, sicurezza)
+        - Un bug del sito
+        - Un problema di accessibilità
+        - Altro
+    validations:
+      required: true
+
+  - type: input
+    id: luogo
+    attributes:
+      label: Dove
+      description: Città, quartiere, via o punto di riferimento.
+      placeholder: "Es. Napoli, Piazza Mercato"
+    validations:
+      required: true
+
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Descrizione
+      description: Cosa succede, da quanto, e cosa pensi servirebbe.
+    validations:
+      required: true
+
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto o link (facoltativo)
+      description: Non caricare foto con persone riconoscibili senza consenso.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conferme
+    attributes:
+      label: Conferme
+      options:
+        - label: Non sto pubblicando dati personali o indirizzi privati di altre persone.
+          required: true
+        - label: Accetto che la segnalazione sia visibile pubblicamente.
+          required: true

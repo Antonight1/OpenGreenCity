@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="page-title">Progetto — MakeNapoliGreen</title>
+  <title id="page-title">Progetto — OpenGreenCity</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles/main.css" />
   <style>#project-map { height: 220px; }</style>
 </head>
 <body>
 
 <nav class="site-nav">
   <div class="inner">
-    <a href="index.html" class="brand"><span class="dot"></span>MakeNapoliGreen</a>
+    <a href="index.html" class="brand"><span class="dot"></span>OpenGreenCity</a>
     <div class="nav-links">
       <a href="index.html#mappa"><span class="lang-it">Mappa</span><span class="lang-en">Map</span></a>
       <a href="projects.html"><span class="lang-it">Progetti</span><span class="lang-en">Projects</span></a>
@@ -153,28 +153,28 @@
 
 <footer class="site-footer">
   <div class="inner">
-    <div class="brand"><span class="dot"></span>MakeNapoliGreen</div>
+    <div class="brand"><span class="dot"></span>OpenGreenCity</div>
     <nav>
       <a href="projects.html"><span class="lang-it">Progetti</span><span class="lang-en">Projects</span></a>
       <a href="start.html"><span class="lang-it">Proponi</span><span class="lang-en">Propose</span></a>
       <a href="about.html"><span class="lang-it">Chi Siamo</span><span class="lang-en">About</span></a>
     </nav>
-    <span>© 2026 MakeNapoliGreen</span>
+    <span>© 2026 OpenGreenCity</span>
   </div>
 </footer>
 
 <button id="back-to-top" aria-label="Torna in cima">↑</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="projects.js"></script>
-<script src="cookie-banner.js"></script>
-<script src="exit-survey.js"></script>
-<script src="script.js"></script>
+<script src="data/projects.js"></script>
+<script src="scripts/cookie-banner.js"></script>
+<script src="scripts/exit-survey.js"></script>
+<script src="scripts/main.js"></script>
 <script>
 (function () {
   const params  = new URLSearchParams(window.location.search);
   const id      = params.get('id');
-  const lang    = (function(){ try { return localStorage.getItem('mng_lang') || 'it'; } catch(e){ return 'it'; } })();
+  const lang    = (function(){ try { return localStorage.getItem('ogc_lang') || 'it'; } catch(e){ return 'it'; } })();
   const project = typeof projects !== 'undefined' ? projects.find(p => p.id === id) : null;
 
   if (!project) {
@@ -184,7 +184,7 @@
   }
 
   document.getElementById('project-content').style.display = 'block';
-  document.getElementById('page-title').textContent = (lang === 'it' ? project.title : project.titleEn) + ' — MakeNapoliGreen';
+  document.getElementById('page-title').textContent = (lang === 'it' ? project.title : project.titleEn) + ' — OpenGreenCity';
 
   // Hero
   const heroImg = document.getElementById('hero-img');

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussioni
+    url: https://github.com/Antonight1/OpenGreenCity/discussions
+    about: Per idee, domande aperte e conversazioni che non sono ancora una issue.
+  - name: 🔒 Segnalazione di sicurezza
+    url: https://github.com/Antonight1/OpenGreenCity/security/advisories/new
+    about: Per vulnerabilità o problemi che non vanno resi pubblici.

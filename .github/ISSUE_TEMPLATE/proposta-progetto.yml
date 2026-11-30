@@ -1,0 +1,66 @@
+name: 💡 Proposta di progetto
+description: Vuoi lanciare o proporre un progetto di sostenibilità urbana
+title: "[Proposta] "
+labels: ["proposta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie! Compila i campi qui sotto. Non serve essere tecnici: scrivi come parleresti a un vicino di casa.
+
+  - type: input
+    id: citta
+    attributes:
+      label: Città e quartiere
+      placeholder: "Es. Napoli, Sanità"
+    validations:
+      required: true
+
+  - type: input
+    id: luogo
+    attributes:
+      label: Luogo (indirizzo o punto di riferimento)
+      description: Se è un indirizzo privato, indica solo la zona.
+      placeholder: "Es. piazza antistante la scuola, via ..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Tipo di progetto
+      options:
+        - Aiuola / verde ornamentale
+        - Orto urbano
+        - Piantumazione di alberi
+        - Pulizia ambientale
+        - Altro
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: La tua idea
+      description: Cosa vuoi fare, perché, e chi potrebbe aiutarti.
+      placeholder: "Vorrei trasformare ... perché ... Ho già parlato con ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: aiuto
+    attributes:
+      label: Di cosa hai bisogno
+      placeholder: "Persone, permessi, materiali, competenze..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conferme
+    attributes:
+      label: Conferme
+      options:
+        - label: Ho letto il codice di condotta e non sto pubblicando dati personali di altre persone.
+          required: true
+        - label: Accetto che la proposta sia visibile pubblicamente.
+          required: true
