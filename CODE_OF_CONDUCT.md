@@ -22,4 +22,4 @@ Vogliamo uno spazio in cui chiunque possa partecipare, indipendentemente da età
 
 Chi gestisce il repository può moderare, chiudere o rimuovere contenuti e, nei casi gravi, bloccare l'accesso. Le decisioni vanno motivate, in pubblico quando possibile.
 
-Per segnalare un problema: apri una issue privata o contatta il manutentore indicato nel README.
+Per segnalare un problema: usa la funzione **Security → Report a vulnerability** su GitHub, così la segnalazione resta privata.

@@ -6,10 +6,7 @@ Questo è un progetto civico senza budget: la segnalazione responsabile è prezi
 
 **Non aprire una issue pubblica** per problemi di sicurezza (es. accesso non autorizzato al database, XSS, esposizione di dati).
 
-Contatta il manutentore in privato:
-
-- Email: *(inserisci qui un indirizzo di contatto)*
-- Oppure usa la funzione *Security > Report a vulnerability* di GitHub
+Usa la funzione **Security → Report a vulnerability** di GitHub: la segnalazione resta privata e visibile solo a chi gestisce il repository.
 
 Descrivi: cosa hai trovato, come riprodurlo, quale impatto ha. Risponderemo appena possibile.
 
